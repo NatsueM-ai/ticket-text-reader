@@ -1,0 +1,18 @@
+name: ticket_text_reader
+description: Reads printed text from a photo on iOS with Apple Vision. Runs on the device; the image is not sent anywhere.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      ios:
+        pluginClass: TicketTextReaderPlugin
